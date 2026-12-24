@@ -5,3 +5,6 @@ __pycache__/
 data/raw/*.log
 data/raw/*.jsonl
 data/processed/
+
+data/raw/unsw/
+models/*.joblib

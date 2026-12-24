@@ -1,0 +1,12 @@
+{
+  "model": "RandomForestClassifier",
+  "dataset": "UNSW-NB15",
+  "train_rows": 175341,
+  "test_rows": 82332,
+  "binary_accuracy": 0.8135,
+  "binary_precision": 0.7476,
+  "binary_recall": 0.9983,
+  "binary_f1": 0.855,
+  "binary_roc_auc": 0.9761,
+  "multiclass_weighted_f1": 0.7262
+}
