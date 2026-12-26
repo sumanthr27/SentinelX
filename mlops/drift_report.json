@@ -1,0 +1,39 @@
+{
+  "features_checked": 8,
+  "drifted_features": [],
+  "retrain_recommended": false,
+  "details": {
+    "dur": {
+      "psi": 0.0172,
+      "status": "Stable"
+    },
+    "sbytes": {
+      "psi": 0.0392,
+      "status": "Stable"
+    },
+    "dbytes": {
+      "psi": 0.0173,
+      "status": "Stable"
+    },
+    "spkts": {
+      "psi": 0.0182,
+      "status": "Stable"
+    },
+    "dpkts": {
+      "psi": 0.016,
+      "status": "Stable"
+    },
+    "rate": {
+      "psi": 0.0565,
+      "status": "Stable"
+    },
+    "sload": {
+      "psi": 0.0501,
+      "status": "Stable"
+    },
+    "dload": {
+      "psi": 0.0106,
+      "status": "Stable"
+    }
+  }
+}

@@ -8,3 +8,6 @@ data/processed/
 
 data/raw/unsw/
 models/*.joblib
+
+mlruns/
+mlflow.db

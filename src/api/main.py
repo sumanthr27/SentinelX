@@ -13,7 +13,8 @@ app = FastAPI(
     description="SIEM, ML Anomaly Detection, Threat Intelligence, Incident Management & GenAI SOC Assistant",
     version="1.0.0",
 )
-
+from src.api.metrics import setup_metrics
+setup_metrics(app)
 VALID_STATUS = Literal["Open", "Investigating", "Resolved", "False Positive"]
 
 
