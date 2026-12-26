@@ -1,0 +1,10 @@
+﻿.venv/
+.git/
+.env
+__pycache__/
+*.pyc
+data/raw/
+data/processed/
+models/*.joblib
+models/playbooks.*
+docs/aws_deployment.md
