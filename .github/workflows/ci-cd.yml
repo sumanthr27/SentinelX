@@ -1,4 +1,4 @@
-﻿name: SentinelX CI/CD
+name: SentinelX CI/CD
 
 on:
   push:
